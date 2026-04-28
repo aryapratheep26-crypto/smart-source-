@@ -1,0 +1,8 @@
+{
+  "name": "SmartSource",
+  "description": "A humanitarian aid coordination platform for volunteers, NGOs, and citizens to efficiently allocate resources and respond to needs in real-time.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
